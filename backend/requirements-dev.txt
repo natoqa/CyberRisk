@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest==9.0.3
+pytest-cov==7.0.0
+ruff==0.15.6
+pip-audit==2.10.0
+zopfli==0.4.3

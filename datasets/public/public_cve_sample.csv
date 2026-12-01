@@ -1,0 +1,2 @@
+cve_id,cvss,cvss_version,kev,kev_added,nvd_url,kev_url,observed_on
+CVE-2021-44228,10,3.1,1,2021-12-10,https://nvd.nist.gov/vuln/detail/CVE-2021-44228,https://github.com/cisagov/kev-data,2026-12-01

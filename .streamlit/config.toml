@@ -1,0 +1,10 @@
+[theme]
+primaryColor = "#0D9488"
+font = "sans serif"
+
+[server]
+maxUploadSize = 4
+headless = true
+
+[browser]
+gatherUsageStats = false

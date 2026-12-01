@@ -1,0 +1,6 @@
+[tool.ruff]
+target-version = "py313"
+extend-exclude = ["backend/alembic/versions/0001_initial_cyberrisk_schema.py"]
+
+[tool.ruff.lint.per-file-ignores]
+"backend/tests/conftest.py" = ["E402"]

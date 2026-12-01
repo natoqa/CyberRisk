@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Cite this software and the source manuscript when using the formal experiments."
+title: "CyberRisk Intelligence"
+type: software
+version: 0.1.0
+authors:
+  - name: "CyberRisk Intelligence contributors"
+license: MIT
+preferred-citation:
+  type: generic
+  version: "V7"
+  title: "Verificación formal y síntesis robusta de umbrales en políticas aditivas de priorización de vulnerabilidades"
+  authors:
+    - family-names: "Quiñones Arriaga"
+      given-names: "Ericson Renato"
+      affiliation: "Universidad Nacional de Trujillo"
+      orcid: "https://orcid.org/0009-0007-0290-3181"
+    - family-names: "Guevara Sánchez"
+      given-names: "Ernesto David"
+      affiliation: "Universidad Nacional de Trujillo"
+      orcid: "https://orcid.org/0009-0005-0175-7827"

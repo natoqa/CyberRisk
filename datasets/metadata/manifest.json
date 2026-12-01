@@ -1,0 +1,180 @@
+{
+  "items": [
+    {
+      "name": "base_grid",
+      "file": "base_grid.csv.gz",
+      "area": "synthetic",
+      "version": "1.0.0",
+      "generated_on": "2026-12-01",
+      "count": 102010,
+      "sha256": "fe2bd3fc50378b70716e05ac4ddea85715e8cfa127cbdb0987f3f91224a241c1",
+      "schema": {
+        "k": "0/1",
+        "e": "exact decimal or fraction",
+        "v": "exact decimal or fraction",
+        "c": "int",
+        "score": "exact decimal or fraction",
+        "priority": "str",
+        "alert": "bool"
+      },
+      "provenance": "Article V7, deterministic synthetic model",
+      "method": "Algorithm 1 · complete article grid",
+      "limitations": "Synthetic design states. The measures do not model an empirical population.",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "boundary_cases",
+      "file": "boundary_cases.csv",
+      "area": "synthetic",
+      "version": "1.0.0",
+      "generated_on": "2026-12-01",
+      "count": 6,
+      "sha256": "dd40db1f58c6e701d2544e8dfe95b9c229b0994ece6e1ff06c12b8562b2d76b5",
+      "schema": {
+        "case": "str",
+        "policy": "JSON",
+        "analytic": "JSON",
+        "envelope": "JSON",
+        "grid": "JSON",
+        "oracle": "JSON",
+        "witness": "JSON",
+        "witness_inputs": "JSON"
+      },
+      "provenance": "Article V7, deterministic synthetic model",
+      "method": "Algorithm 3 · six directional cases",
+      "limitations": "Synthetic design states. The measures do not model an empirical population.",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "policy_configurations",
+      "file": "policy_configurations.csv",
+      "area": "synthetic",
+      "version": "1.0.0",
+      "generated_on": "2026-12-01",
+      "count": 24,
+      "sha256": "f983d3bf89aada6aab438c3f8ec794b51633a8fa6cf398669acee522da9b481b",
+      "schema": {
+        "policy": "JSON",
+        "reachable": "JSON",
+        "contradiction": "bool",
+        "states": "int",
+        "agrees": "bool"
+      },
+      "provenance": "Article V7, deterministic synthetic model",
+      "method": "Algorithm 2 · factorial grid comparison",
+      "limitations": "Synthetic design states. The measures do not model an empirical population.",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "rational_oracle_cases",
+      "file": "rational_oracle_cases.csv",
+      "area": "synthetic",
+      "version": "1.0.0",
+      "generated_on": "2026-12-01",
+      "count": 111,
+      "sha256": "055df80e7c616d2d0250b48a21f22f79743ce1cfc842571daa61bf5aaf26f7be",
+      "schema": {
+        "group": "str",
+        "policy": "JSON",
+        "agrees": "bool",
+        "analytic": "JSON",
+        "oracle": "JSON"
+      },
+      "provenance": "Article V7, deterministic synthetic model",
+      "method": "Algorithm 4 · Fourier–Motzkin regression",
+      "limitations": "Synthetic design states. The measures do not model an empirical population.",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "missing_signal_cases",
+      "file": "missing_signal_cases.csv",
+      "area": "synthetic",
+      "version": "1.0.0",
+      "generated_on": "2026-12-01",
+      "count": 2030,
+      "sha256": "aa22c0e95dfe17c83ab8f76825a5a8ac952313845b9e63ae9b44cb3c1e2238de",
+      "schema": {
+        "k": "0/1",
+        "e": "nullable rational",
+        "v": "nullable rational",
+        "c": "int",
+        "missing_e": "bool",
+        "missing_v": "bool",
+        "low": "exact decimal or fraction",
+        "high": "exact decimal or fraction",
+        "ambiguous_priority": "bool",
+        "indeterminate_alert": "bool"
+      },
+      "provenance": "Article V7, deterministic synthetic model",
+      "method": "Algorithm 1 · incomplete observable states",
+      "limitations": "Synthetic design states. The measures do not model an empirical population.",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "weighted_coverage_results",
+      "file": "weighted_coverage_results.csv",
+      "area": "synthetic",
+      "version": "1.0.0",
+      "generated_on": "2026-12-01",
+      "count": 30,
+      "sha256": "6f9f5f4b6e71a85e376f3469322352e1e2548c4008b6d1ea671afbb81e2f6f47",
+      "schema": {
+        "measure": "str",
+        "threshold": "exact decimal or fraction",
+        "total_mass": "int",
+        "high_mass": "int",
+        "coverage": "exact decimal or fraction"
+      },
+      "provenance": "Article V7, deterministic synthetic model",
+      "method": "Algorithm 3 · six design measures",
+      "limitations": "Synthetic design states. The measures do not model an empirical population.",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "robust_threshold_results",
+      "file": "robust_threshold_results.csv",
+      "area": "synthetic",
+      "version": "1.0.0",
+      "generated_on": "2026-12-01",
+      "count": 6,
+      "sha256": "137e81c7fc6dcec3891d8a8622c86815196dc159ee91b7e2fccb7f8fae6ad7be",
+      "schema": {
+        "nominal_threshold": "exact decimal or fraction",
+        "rho": "exact decimal or fraction",
+        "L": "exact decimal or fraction",
+        "B": "exact decimal or fraction",
+        "reachable_interval": "nullable JSON",
+        "positive_interval": "nullable JSON",
+        "optimal_threshold": "nullable rational",
+        "slack": "nullable rational"
+      },
+      "provenance": "Article V7, deterministic synthetic model",
+      "method": "Algorithms 3–4 · exact box parameter sweep",
+      "limitations": "Synthetic design states. The measures do not model an empirical population.",
+      "license": "CC0-1.0"
+    },
+    {
+      "name": "public_cve_sample",
+      "file": "public_cve_sample.csv",
+      "area": "public",
+      "version": "1.0.0",
+      "generated_on": "2026-12-01",
+      "count": 1,
+      "sha256": "1a816a831bc0e5f125682fc997b82f4ba22386ef459ce51199548e86cfedd2fd",
+      "schema": {
+        "cve_id": "str",
+        "cvss": "exact decimal or fraction",
+        "cvss_version": "str",
+        "kev": "0/1",
+        "kev_added": "ISO date",
+        "nvd_url": "URL",
+        "kev_url": "URL",
+        "observed_on": "ISO date"
+      },
+      "provenance": "NIST NVD and CISA KEV",
+      "method": "Article §4.1.2 cross-checked against NVD and CISA KEV",
+      "limitations": "One public reference record. EPSS and organizational inputs are absent.",
+      "license": "NIST NVD public-domain notice and CISA KEV CC0-1.0; see datasets/README.md"
+    }
+  ]
+}

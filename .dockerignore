@@ -1,0 +1,16 @@
+.git
+.env
+.env.*
+.venv
+.tools
+**/__pycache__
+**/*.egg-info
+frontend/node_modules
+frontend/dist
+frontend/test-results
+frontend/playwright-report
+.pytest_cache
+.ruff_cache
+.coverage
+coverage.xml
+engine/build/

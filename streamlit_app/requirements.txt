@@ -1,0 +1,6 @@
+./engine
+streamlit==1.67.0
+plotly==6.5.2
+numpy==2.4.3
+pandas==2.3.3
+pillow==13.0.0

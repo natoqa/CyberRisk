@@ -1,0 +1,24 @@
+services:
+  - name: cyberrisk-intelligence-api
+    type: web
+    runtime: docker
+    plan: free
+    dockerfilePath: ./infrastructure/backend.Dockerfile
+    healthCheckPath: /ready
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: SECURE_COOKIES
+        value: "1"
+      - key: SOURCE_MODE
+        value: "offline"
+      - key: APP_ORIGINS
+        sync: false
+      - key: BOOTSTRAP_ADMIN_EMAIL
+        sync: false
+      - key: BOOTSTRAP_ADMIN_PASSWORD
+        sync: false
+      - key: NVD_API_KEY
+        sync: false
