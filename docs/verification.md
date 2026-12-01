@@ -27,4 +27,8 @@ Ejecución local del 1 de diciembre de 2026. Se usó CPython 3.13.5, PostgreSQL 
 
 ## Alcance de la comprobación
 
-Las pruebas automáticas cubren selección de idioma, tema, controles principales y navegación en Edge de escritorio y con viewport móvil. El micrófono físico, la reproducción audible y la conformidad WCAG completa requieren evaluación adicional. Docker Desktop falló al arrancar, por lo que PostgreSQL y el backend se verificaron directamente; se validó el manifiesto de Compose sin ejecutar sus contenedores. GitHub Actions y el despliegue público requieren los destinos descritos en la [guía de despliegue](deployment.md).
+Las pruebas automáticas cubren selección de idioma, tema, controles principales y navegación en Edge de escritorio y con viewport móvil. El micrófono físico, la reproducción audible y la conformidad WCAG completa requieren evaluación adicional. GitHub Actions y el despliegue público requieren los destinos descritos en la [guía de despliegue](deployment.md).
+
+## Verificación con Docker Compose
+
+Docker Engine 29.7.2 y Compose 5.3.1 arrancaron PostgreSQL, FastAPI, Nginx con el build de React y Streamlit en un proyecto de prueba aislado. Se comprobó la disponibilidad de la web, el proxy REST y la salud del laboratorio. La API autenticó al administrador de prueba, escribió un activo en PostgreSQL y volvió a leerlo. El motor devolvió 43,125 como umbral robusto y 111/111 coincidencias con el oráculo. El proyecto de prueba y su volumen se retiraron al finalizar.
